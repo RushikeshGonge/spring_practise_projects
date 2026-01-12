@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 18_Employee
+  datasource:
+    url: jdbc:mysql://localhost:33061/emp
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8080

@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 11_Spring_Security-Database
+  datasource:
+    url: jdbc:mysql://localhost:33061/user
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 9090

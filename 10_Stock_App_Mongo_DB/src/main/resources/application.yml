@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: 05_Stock_App_Data_JPA
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: freshers_sep_25
+server:
+  port: 9090

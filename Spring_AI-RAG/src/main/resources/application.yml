@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Spring_AI-RAG
+  ai:
+    ollama:
+      chat:
+        options:
+          model: mistral:latest
+      embedding:
+        options:
+          model: mistral:latest
+server:
+  port: 9292

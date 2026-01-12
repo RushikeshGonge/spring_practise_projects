@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 05_Stock_App_Data_JPA
+  datasource:
+    url: jdbc:mysql://localhost:33061/jpaDemo
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 9090

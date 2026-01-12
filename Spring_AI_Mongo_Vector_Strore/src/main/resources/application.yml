@@ -1,0 +1,29 @@
+
+spring:
+  application:
+    name: Spring_AI_Excel_Vector_Strore
+
+  ai:
+    ollama:
+      chat:
+        options:
+          model: mistral:latest
+      embedding:
+        options:
+          model: nomic-embed-text:latest
+
+    vectorstore:
+      mongodb:
+        path-name: "embedding"            # field that stores embedding array
+        initialize-schema: true           # auto-create collection + vector index
+        collection-name: "vector_store"   # MongoDB collection name
+        vector-index-name: "vector_index" # optional (explicit index name)
+        num-candidates: 500               # optional (ANN search candidates)
+
+  data:
+    mongodb:
+      uri: "mongodb+srv://root:root@cluster0.163mnqa.mongodb.net/vector_db?retryWrites=true&w=majority"
+      database: "vector_db"
+
+server:
+  port: 9393

@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: 02_StockApp
+server:
+  port: 8080

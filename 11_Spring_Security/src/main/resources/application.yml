@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: 11_Spring_Security
+    
+  security:
+    user:
+      name: user
+      password: 123
+    

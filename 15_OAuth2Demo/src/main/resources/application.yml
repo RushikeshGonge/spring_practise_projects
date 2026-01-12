@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: 15_OAuth2Demo
+  security:
+     oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23liaI9BcREIudRH2W
+            client-secret: 32a43420372c729facfd198b7a9df28fd9bf0517
+server:
+  port: 9090

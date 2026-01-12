@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: Spring_AI
+  ai:
+    ollama:
+      chat:
+        options:
+          model: llama3.2:latest
+
+server:
+  port: 9595
